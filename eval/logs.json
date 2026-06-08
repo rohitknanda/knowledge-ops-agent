@@ -1,0 +1,673 @@
+[
+  {
+    "timestamp": "2026-06-01T10:05:38.674225",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever ERROR: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/embedding-001 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T10:11:39.947985",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever ERROR: Error embedding content (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T10:42:12.713204",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T10:47:54.878160",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever ERROR: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:01:31.487368",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever ERROR: Collection expecting embedding with dimension of 3072, got 384",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:04:19.510395",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:11:38.206782",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:31:01.061690",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:35:10.480447",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-01T11:43:18.254309",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00",
+      "Guardrail: Average similarity score 0.44 is below threshold 0.5"
+    ],
+    "final_answer_preview": "\u26a0\ufe0f Insufficient Information: Relevant documents could not be found.\nReason: Average similarity score 0.44 is below threshold 0.5\nPlease check if the relevant documents are in the docs/ folder.",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-01T11:46:29.038817",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:17:06.171299",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever ERROR: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-02T17:24:09.158316",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:24:42.715715",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:35:14.238456",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:37:33.370799",
+    "session_id": "chat_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:44:35.130617",
+    "session_id": "chat_user",
+    "query": "what is the capital of india",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "General Knowledge"
+      ],
+      "reasoning": "The user is asking a factual question about the capital of India, which is general knowledge and not related to the HR policy or SOPs. Therefore, the system needs to retrieve this information from a general knowledge source and then analyze it to provide the answer."
+    },
+    "docs_retrieved": 1,
+    "retrieval_scores": [
+      0.175
+    ],
+    "avg_retrieval_score": 0.175,
+    "grounding_score": 1.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 1 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse']",
+      "Retriever: 1 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00",
+      "Guardrail: Average similarity score 0.175 is below threshold 0.3"
+    ],
+    "final_answer_preview": "Insufficient Information: Relevant documents could not be found.\nReason: Average similarity score 0.175 is below threshold 0.3\nPlease check that the relevant documents are in the docs/ folder.",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T17:58:41.927920",
+    "session_id": "chat_user",
+    "query": "sick leave",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy"
+      ],
+      "reasoning": "The user is asking about 'sick leave', which is a policy-related topic. The HR policy document is the most relevant source for this information. The plan involves retrieving the document, analyzing its content for sick leave details, and then verifying the information."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.367,
+      0.132
+    ],
+    "avg_retrieval_score": 0.249,
+    "grounding_score": 1.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 2 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00",
+      "Guardrail: Average similarity score 0.249 is below threshold 0.3"
+    ],
+    "final_answer_preview": "Insufficient Information: Relevant documents could not be found.\nReason: Average similarity score 0.249 is below threshold 0.3\nPlease check that the relevant documents are in the docs/ folder.",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T18:16:48.424898",
+    "session_id": "chat_user",
+    "query": "What leaves are available for new employees joining in April?Compare annual leave and sick leave policies.What are all the benefits for a new employee?What is the DA for travel to Mumbai vs other cities?",
+    "plan": {},
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 3 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 3 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 3 prior turn(s) loaded",
+      "Graph ERROR: RetryError[<Future at 0x1ff2e836a50 state=finished raised ChatGoogleGenerativeAIError>]"
+    ],
+    "final_answer_preview": "System error after 3 attempts: RetryError[<Future at 0x1ff2e836a50 state=finished raised ChatGoogleGenerativeAIError>]",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-06-05T10:08:35.825629",
+    "session_id": "demo_user",
+    "query": "What is the leave policy for new employees?",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To determine the leave policy for new employees, I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs). Then, I will analyze these documents to extract the specific details regarding new employee leave. Finally, I will verify this information to ensure accuracy and completeness."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.537,
+      0.343
+    ],
+    "avg_retrieval_score": 0.44,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'demo_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.1)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "New employees joining Enterprise Corp after April 1 will receive annual leave on a pro-rata basis [Source: docs\\sample_hr_policy.txt, Page: 0]. All full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. Leave must be applied for at least 3 ",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  }
+]
