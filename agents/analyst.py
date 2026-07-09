@@ -1,18 +1,15 @@
 """
 Analyst Agent
 -------------
-Expert thinker — performs cross-document reasoning
-over retrieved documents to generate an answer.
-Uses Google Gemini API.
+Performs cross-document reasoning over retrieved documents to generate an
+answer. Uses Google Gemini API.
 """
 
-import logging
 import os
+
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tenacity import retry, stop_after_attempt, wait_exponential
-
-logger = logging.getLogger(__name__)
 
 load_dotenv()
 
@@ -33,18 +30,16 @@ def _invoke_llm(llm, prompt: str):
 
 def analyst_agent(state: dict) -> dict:
     if not state.get("retrieved_docs"):
-        state["draft_answer"] = (
-            "No relevant documents were found to answer this query."
-        )
-        state["trace"].append("Analyst: No docs available — skipped")
+        state["draft_answer"] = "No relevant documents were found to answer this query."
+        state["trace"].append("Analyst: No docs available - skipped")
         return state
 
     llm = get_llm()
 
     context_parts = []
-    for i, doc in enumerate(state["retrieved_docs"], 1):
+    for index, doc in enumerate(state["retrieved_docs"], 1):
         context_parts.append(
-            f"[Document {i} | Source: {doc['source']} | "
+            f"[Document {index} | Source: {doc['source']} | "
             f"Page: {doc['page']} | Score: {doc['score']}]\n"
             f"{doc['content']}"
         )
@@ -55,7 +50,7 @@ You are an expert analyst for enterprise knowledge management.
 
 Answer the user query using ONLY the provided source documents.
 For every claim, cite the source like: [Source: filename, Page: X]
-If documents don't have enough info, say so clearly.
+If documents do not have enough info, say so clearly.
 Be precise, factual, and professional.
 
 User Query: {state['query']}

@@ -669,5 +669,235 @@
     "sources_used": [
       "docs\\sample_hr_policy.txt"
     ]
+  },
+  {
+    "timestamp": "2026-07-08T11:10:13.949617",
+    "session_id": "chat_user",
+    "query": "what is the sick leave policy",
+    "plan": {},
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Graph ERROR: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': {}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    ],
+    "final_answer_preview": "System error after 3 attempts: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': ",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-07-08T11:21:53.459600",
+    "session_id": "chat_user",
+    "query": "what is the sick leave policy",
+    "plan": {},
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 1 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 1 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 1 prior turn(s) loaded",
+      "Graph ERROR: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': {}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    ],
+    "final_answer_preview": "System error after 3 attempts: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': ",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-07-08T11:22:00.166084",
+    "session_id": "chat_user",
+    "query": "what is the sick leave policy",
+    "plan": {},
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 2 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 2 prior turn(s) loaded",
+      "Memory: Session 'chat_user' \u2014 2 prior turn(s) loaded",
+      "Graph ERROR: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': {}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    ],
+    "final_answer_preview": "System error after 3 attempts: 1 validation error for ChatGoogleGenerativeAI\n  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'gemini-2.5-fla... 30, 'model_kwargs': ",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-07-08T11:23:04.638527",
+    "session_id": "chat_user",
+    "query": "what is leave policy",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To answer 'what is leave policy', I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs) that define leave. Then, I'll analyze these documents to extract the key components of the leave policy. Finally, I'll verify the extracted information for accuracy and completeness."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-07-08T11:24:06.737792",
+    "session_id": "chat_user",
+    "query": "What is annual leave policy",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "The user is asking for a specific type of leave policy (annual leave). Retrieving relevant HR policies and SOPs is the first step. Analyzing these documents will help extract the details of the annual leave policy. Verifying the extracted information against the source documents ensures accuracy."
+    },
+    "docs_retrieved": 0,
+    "retrieval_scores": [],
+    "avg_retrieval_score": 0.0,
+    "grounding_score": 0.0,
+    "flagged": true,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 1 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 0 docs found (threshold=0.6)",
+      "Analyst: No docs available \u2014 skipped",
+      "Verifier: FLAGGED \u2014 no source docs"
+    ],
+    "final_answer_preview": "Low Confidence: No source documents retrieved. Please consult original documents directly.",
+    "sources_used": []
+  },
+  {
+    "timestamp": "2026-07-08T11:31:21.362761",
+    "session_id": "chat_user",
+    "query": "what is leave policy",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To answer 'what is leave policy', I need to retrieve relevant HR policies and Standard Operating Procedures (SOPs) that define leave. Then, I'll analyze these documents to extract the key components of the leave policy. Finally, I'll verify the extracted information for accuracy and completeness."
+    },
+    "docs_retrieved": 1,
+    "retrieval_scores": [
+      0.409
+    ],
+    "avg_retrieval_score": 0.409,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'chat_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 1 docs found (threshold=0.4)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "The leave policy at Enterprise Corp outlines several types of leave for employees. Full-time employees are entitled to 21 days of annual leave per year [Source: docs\\sample_hr_policy.txt, Page: 0]. For new employees joining after April 1, annual leave is provided on a pro-rata basis [Source: docs\\sa",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-07-08T12:39:36.963593",
+    "session_id": "web_user",
+    "query": "what is the leave policy",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "To answer the user's query about the leave policy, I need to retrieve relevant documents, analyze their content to extract the policy details, and then verify the accuracy and completeness of the extracted information."
+    },
+    "docs_retrieved": 1,
+    "retrieval_scores": [
+      0.482
+    ],
+    "avg_retrieval_score": 0.482,
+    "grounding_score": 1.0,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'web_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 1 docs found (threshold=0.4)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=1.00"
+    ],
+    "final_answer_preview": "Enterprise Corp's leave policy includes the following provisions:\n\n**Annual Leave:**\n*   Full-time employees receive 21 days of annual leave per year. [Source: docs\\sample_hr_policy.txt, Page: 0]\n*   Employees hired after April 1 will have their leave calculated on a pro-rata basis. [Source: docs\\sa",
+    "sources_used": [
+      "docs\\sample_hr_policy.txt"
+    ]
+  },
+  {
+    "timestamp": "2026-07-09T12:29:13.284743",
+    "session_id": "web_user",
+    "query": "Whats the iran strike area",
+    "plan": {
+      "steps": [
+        "retrieve",
+        "analyse",
+        "verify"
+      ],
+      "needs_memory": false,
+      "doc_focus": [
+        "HR policy",
+        "SOP"
+      ],
+      "reasoning": "The user is asking for a specific location related to a 'strike area' in Iran. This is likely a request for factual information that can be retrieved from external sources. Analysis will be needed to interpret the retrieved information and verify its accuracy. HR policy and SOPs are unlikely to contain this specific information, but are included as a general default for knowledge system queries."
+    },
+    "docs_retrieved": 2,
+    "retrieval_scores": [
+      0.637,
+      0.584
+    ],
+    "avg_retrieval_score": 0.611,
+    "grounding_score": 0.85,
+    "flagged": false,
+    "agent_trace": [
+      "Memory: Session 'web_user' \u2014 0 prior turn(s) loaded",
+      "Orchestrator: Plan created \u2014 steps=['retrieve', 'analyse', 'verify']",
+      "Retriever: 2 docs found (threshold=0.4)",
+      "Analyst: Draft answer created with source citations",
+      "Verifier: PASSED \u2014 score=0.85"
+    ],
+    "final_answer_preview": "On March 21, 2026, Iran fired two intermediate-range ballistic missiles aimed at the US-UK military base at Diego Garcia, a remote island installation in the Indian Ocean [Source: C:\\Users\\adity\\Downloads\\knowledge-ops-agent\\knowledge-ops-agent\\docs\\The Expanding Radius Iran\u2019s 4,000km Strike.docx, P",
+    "sources_used": [
+      "C:\\Users\\adity\\Downloads\\knowledge-ops-agent\\knowledge-ops-agent\\docs\\The Expanding Radius Iran\u2019s 4,000km Strike.docx"
+    ]
   }
 ]

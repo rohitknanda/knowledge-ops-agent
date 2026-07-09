@@ -1,4 +1,5 @@
 import os
+
 from dotenv import load_dotenv
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
@@ -19,11 +20,9 @@ def retriever_agent(state: dict) -> dict:
     threshold = float(os.getenv("CONFIDENCE_THRESHOLD", 0.6))
     try:
         vectorstore = load_vectorstore()
-        results = vectorstore.similarity_search_with_score(
-            state["query"], k=5
-        )
-    except Exception as e:
-        state["trace"].append(f"Retriever ERROR: {str(e)}")
+        results = vectorstore.similarity_search_with_score(state["query"], k=5)
+    except Exception as exc:
+        state["trace"].append(f"Retriever ERROR: {exc}")
         state["retrieved_docs"] = []
         state["retrieval_scores"] = []
         return state

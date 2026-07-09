@@ -1,14 +1,14 @@
 """
 Orchestrator Agent
 ------------------
-System manager — converts the user query into a
-step-by-step execution plan.
+Converts the user query into a step-by-step execution plan.
 Uses Google Gemini API.
 """
 
 import json
 import logging
 import os
+
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tenacity import retry, stop_after_attempt, wait_exponential
@@ -39,8 +39,11 @@ def parse_json_safe(text: str) -> dict:
         if start == -1 or end == 0:
             raise ValueError("No JSON object found in response")
         return json.loads(text[start:end])
-    except Exception as e:
-        logger.warning("Orchestrator: Failed to parse LLM JSON response (%s) — using default plan", e)
+    except Exception as exc:
+        logger.warning(
+            "Orchestrator: failed to parse LLM JSON response (%s); using default plan",
+            exc,
+        )
         return {
             "steps": ["retrieve", "analyse", "verify"],
             "needs_memory": False,
@@ -54,8 +57,8 @@ def orchestrator_agent(state: dict) -> dict:
     history_text = ""
     if state.get("conversation_history"):
         history_text = "\n".join([
-            f"Q: {h['query']}\nA: {h['answer']}"
-            for h in state["conversation_history"][-3:]
+            f"Q: {item['query']}\nA: {item['answer']}"
+            for item in state["conversation_history"][-3:]
         ])
 
     prompt = f"""
@@ -82,6 +85,6 @@ Return ONLY valid JSON, nothing else. No extra text.
 
     state["plan"] = plan
     state["trace"].append(
-        f"Orchestrator: Plan created — steps={plan.get('steps', [])}"
+        f"Orchestrator: Plan created - steps={plan.get('steps', [])}"
     )
     return state

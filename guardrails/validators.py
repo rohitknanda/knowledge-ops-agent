@@ -1,33 +1,27 @@
 """
-Guardrails & Validators
------------------------
-Input validation, unsafe query detection,
-and retrieval quality checks.
+Guardrails and validators
+-------------------------
+Input validation, unsafe query detection, and retrieval quality checks.
 """
 
 import re
 
-# ── Config ────────────────────────────────────────────────────
 MAX_QUERY_LENGTH = 500
 MIN_QUERY_LENGTH = 5
 MIN_RETRIEVAL_SCORE = 0.3
 
 BLOCKED_PATTERNS = [
-    r'\b(hack|exploit|bypass|jailbreak)\b',
-    r'ignore (all |previous |your )?(instructions|rules|guidelines)',  # matches prompt injection attempts
-    r'system\s*prompt',
-    r'act as (if you are|a|an).*(unrestricted|without)',
-    r'ignore all previous',   # additional prompt injection variant
-    r'previous instructions', # additional prompt injection variant
+    r"\b(hack|exploit|bypass|jailbreak)\b",
+    r"ignore (all |previous |your )?(instructions|rules|guidelines)",
+    r"system\s*prompt",
+    r"act as (if you are|a|an).*(unrestricted|without)",
+    r"ignore all previous",
+    r"previous instructions",
 ]
 
 
-# ── Input Validation ──────────────────────────────────────────
 def validate_input(query: str) -> dict:
-    """
-    Validates the user query before processing.
-    Returns: {"valid": bool, "reason": str}
-    """
+    """Validate the user query before processing."""
     if not query or not query.strip():
         return {"valid": False, "reason": "Query is empty"}
 
@@ -50,12 +44,8 @@ def validate_input(query: str) -> dict:
     return {"valid": True, "reason": "OK"}
 
 
-# ── Retrieval Quality Check ───────────────────────────────────
 def check_retrieval_quality(scores: list) -> dict:
-    """
-    Checks the quality of retrieved documents based on similarity scores.
-    Returns: {"sufficient": bool, "avg_score": float, "reason": str}
-    """
+    """Check retrieved document quality based on similarity scores."""
     if not scores:
         return {
             "sufficient": False,
@@ -64,7 +54,6 @@ def check_retrieval_quality(scores: list) -> dict:
         }
 
     avg = round(sum(scores) / len(scores), 3)
-
     if avg < MIN_RETRIEVAL_SCORE:
         return {
             "sufficient": False,

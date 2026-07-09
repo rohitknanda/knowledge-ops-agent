@@ -1,14 +1,14 @@
 """
 Verifier Agent
 --------------
-Fact checker — compares the answer against source
-documents to detect and prevent hallucinations.
+Compares the answer against source documents to detect hallucinations.
 Uses Google Gemini API.
 """
 
 import json
 import logging
 import os
+
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
 from tenacity import retry, stop_after_attempt, wait_exponential
@@ -41,8 +41,11 @@ def parse_json_safe(text: str) -> dict:
         if start == -1 or end == 0:
             raise ValueError("No JSON object found in response")
         return json.loads(text[start:end])
-    except Exception as e:
-        logger.warning("Verifier: Failed to parse LLM JSON response (%s) — defaulting score to 0.5", e)
+    except Exception as exc:
+        logger.warning(
+            "Verifier: failed to parse LLM JSON response (%s); defaulting score to 0.5",
+            exc,
+        )
         return {"score": 0.5, "grounded": True, "reason": "Parse error"}
 
 
@@ -61,12 +64,12 @@ def verifier_agent(state: dict) -> dict:
         )
         state["grounding_score"] = 0.0
         state["flagged"] = True
-        state["trace"].append("Verifier: FLAGGED — no source docs")
+        state["trace"].append("Verifier: FLAGGED - no source docs")
         return state
 
     llm = get_llm()
     sources_text = "\n\n".join([
-        d["content"] for d in state["retrieved_docs"]
+        doc["content"] for doc in state["retrieved_docs"]
     ])
 
     prompt = f"""
@@ -98,15 +101,15 @@ Return ONLY this JSON, no other text:
         state["final_answer"] = (
             f"Low Confidence Answer (score: {score:.2f})\n\n"
             f"Reason: {result.get('reason', 'Unknown')}\n\n"
-            f"Please consult original documents directly."
+            "Please consult original documents directly."
         )
         state["flagged"] = True
         state["trace"].append(
-            f"Verifier: FLAGGED — score={score:.2f} below {MIN_GROUNDING_SCORE}"
+            f"Verifier: FLAGGED - score={score:.2f} below {MIN_GROUNDING_SCORE}"
         )
     else:
         state["final_answer"] = state["draft_answer"]
         state["flagged"] = False
-        state["trace"].append(f"Verifier: PASSED — score={score:.2f}")
+        state["trace"].append(f"Verifier: PASSED - score={score:.2f}")
 
     return state
